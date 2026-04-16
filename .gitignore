@@ -1,0 +1,17 @@
+.DS_Store
+
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.idea/
+.vscode/
+
+source/
+result/
+
+*.log
+*.tmp
+*.temp
